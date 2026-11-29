@@ -50,6 +50,23 @@ flowchart LR
   end
 ```
 
+**Arrows in words:**
+
+| From (cause) | To (effect) | Pattern |
+|---|---|---|
+| PM holds 4 roles | No regular triage | fork from confounder C3 |
+| PM holds 4 roles | Requester waits > 1 month for a decision | fork from confounder C3 |
+| No regular triage | Untriaged cases pile up (≈40) | chain H1a |
+| Untriaged cases pile up | Requester waits > 1 month for a decision | chain H1a |
+| No regular triage | Every request treated as accepted by default | chain to H1b |
+| Every request treated as accepted | ≈21 cases in progress per pair | chain to H1b |
+| ≈21 cases in progress per pair | Switching and restarts | chain H1b |
+| Switching and restarts | 2-3 cases done per month | chain H1b |
+| Many large development cases | ≈21 cases in progress per pair | fork from confounder C2 |
+| Many large development cases | 2-3 cases done per month | fork from confounder C2 |
+| Case is small | Case appears in closed-case statistics | into collider K |
+| Case got an early decision | Case appears in closed-case statistics | into collider K |
+
 | Node | Role on which path | Why it is there |
 |---|---|---|
 | Untriaged cases pile up | M on A → B1 | the mechanism of waiting for a decision |
