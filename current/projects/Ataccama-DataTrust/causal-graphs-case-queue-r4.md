@@ -178,6 +178,26 @@ flowchart LR
   Ed --> K
 ```
 
+**Arrows in words:**
+
+| From (cause) | To (effect) | Pattern |
+|---|---|---|
+| Pace of the DG/DQ rollout | A new function becomes interested in DG/DQ | fork from confounder Rp |
+| Pace of the DG/DQ rollout | Urgent onboarding assignments (graph 2) | fork from confounder Rp |
+| A new function becomes interested | Engagement department forwards questions to the team | chain H2/H4 |
+| Duty boundary of the engagement department not agreed | Engagement department forwards questions to the team | joint condition (H4) |
+| Engagement department forwards questions | Team explains to each function individually | chain H2/H4 |
+| Team explains individually | Engineer hours on explanation | chain H2/H4 |
+| Engineer hours on explanation | Fewer cases done | chain H2/H4 |
+| Team explains individually | The function's steward is trained | balancing branch |
+| Steward is trained | Steward resolves DQ problems alone (t+1) | balancing branch |
+| Steward resolves DQ problems alone | Fewer repeated questions and misrouted DQ cases (t+1) | balancing branch |
+| Data maturity of the function | Steward is trained | fork from confounder Mt |
+| Data maturity of the function | Steward resolves DQ problems alone | fork from confounder Mt |
+| Data maturity of the function | Fewer repeated questions and misrouted DQ cases | fork from confounder Mt |
+| Team explains individually | Function counted as "engaged" in the department's report | into collider K |
+| Engagement department's effort | Function counted as "engaged" in the department's report | into collider K |
+
 | Node | Role on which path | Why it is there |
 |---|---|---|
 | Forwarding, individual explanation, explanation hours | M on F → B | the mechanism of H2/H4: interest of a function becomes lost case time |
