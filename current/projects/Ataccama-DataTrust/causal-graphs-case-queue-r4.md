@@ -112,6 +112,25 @@ flowchart LR
   Ab --> Z
 ```
 
+**Arrows in words:**
+
+| From (cause) | To (effect) | Pattern |
+|---|---|---|
+| Requester waited > 1 month (t) | Escalation to management (t+1) | loop; into collider E |
+| Requester is a senior manager | Escalation to management (t+1) | into collider E |
+| Escalation to management (t+1) | Urgent assignment to a pair (t+1) | loop |
+| Urgent assignment to a pair | Pair drops other cases (t+1) | loop |
+| Rule "urgent preempts everything" | Pair drops other cases | joint condition with the urgent assignment |
+| Pair drops other cases | Fewer cases done (t+1) | loop |
+| Fewer cases done (t+1) | Even longer waiting (t+2) | loop closes in the next period |
+| Budget cycle, quarter end | Urgent assignment to a pair | fork from confounder Q |
+| Budget cycle, quarter end | Fewer cases done | fork from confounder Q |
+| A new function joins | Urgent assignment to a pair | fork from confounder R |
+| A new function joins | More arrivals (t+1) | fork from confounder R |
+| More arrivals (t+1) | Even longer waiting (t+2) | chain from R |
+| Pair drops other cases | Week with zero closures | into collider Z |
+| Engineer on leave or ill | Week with zero closures | into collider Z |
+
 | Node | Role on which path | Why it is there |
 |---|---|---|
 | Escalation (t+1) | M on the loop W0 → U; **K** of long waiting and requester seniority | the same event has two roles; studying only escalated cases (the ones everybody remembers) creates a false link between seniority and waiting |
