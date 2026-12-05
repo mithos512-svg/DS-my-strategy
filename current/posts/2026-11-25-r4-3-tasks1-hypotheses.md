@@ -6,7 +6,7 @@ url: https://systemsworld.club/t/gipotezy-na-lestnicze-prichinnosti-pochemu-isto
 created: 2026-11-25
 published_at: 2026-11-26
 status: опубликован
-source: R4.3:1, R4.3:2, R4.3:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/hypotheses-case-queue-r4.md (v1.0), interventions-case-queue-r4.md (v1.3)
+source: R4.3:1, R4.3:2, R4.3:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-25-hypotheses-case-queue-r4.md (v1.0), 2026-11-22-interventions-case-queue-r4.md (v1.3)
 ---
 
 # Гипотезы на лестнице причинности: почему история трекера не ответит на главный вопрос
