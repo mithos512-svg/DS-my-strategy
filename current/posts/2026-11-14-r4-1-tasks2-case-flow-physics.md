@@ -6,7 +6,7 @@ url: https://systemsworld.club/t/fizika-nashego-potoka-kejsov-zagruzka-za-100-i-
 created: 2026-11-14
 published_at: 2026-11-15
 status: опубликован
-source: R4.1:Tasks2, R4.1:7-R4.1:9 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/case-flow-physics-r4.md (v1.0)
+source: R4.1:Tasks2, R4.1:7-R4.1:9 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-14-case-flow-physics-r4.md (v1.0)
 ---
 
 # Физика нашего потока кейсов: загрузка за 100 % и вопросы, которые останавливают всё
