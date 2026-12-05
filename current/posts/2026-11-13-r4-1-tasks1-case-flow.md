@@ -6,7 +6,7 @@ url:
 created: 2026-11-13
 published_at:
 status: черновик
-source: R4.1:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/case-journey-flow-r4.md (v1.0); FPF Library снапшот 20261112T230943Z
+source: R4.1:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-13-case-journey-flow-r4.md (v1.0); FPF Library снапшот 20261112T230943Z
 ---
 
 # Сорок месяцев на кейс: что показал закон Литтла в нашей очереди запросов
