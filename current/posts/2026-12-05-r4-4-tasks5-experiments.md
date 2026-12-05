@@ -6,7 +6,7 @@ url:
 created: 2026-12-05
 published_at:
 status: черновик
-source: R4.4:5, R4.4:6, R4.4:Tasks5 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/experiments-case-queue-r4.md (v1.0)
+source: R4.4:5, R4.4:6, R4.4:Tasks5 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/2026-12-05-experiments-case-queue-r4.md (v1.0)
 ---
 
 # Два эксперимента для очереди кейсов и девять способов их испортить
