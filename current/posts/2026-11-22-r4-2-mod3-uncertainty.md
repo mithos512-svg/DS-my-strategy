@@ -6,7 +6,7 @@ url:
 created: 2026-11-22
 published_at:
 status: черновик
-source: R4.2:7, R4.2:Mod3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/uncertainty-case-queue-r4.md (v1.0), interventions-case-queue-r4.md (v1.2)
+source: R4.2:7, R4.2:Mod3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-22-uncertainty-case-queue-r4.md (v1.0), 2026-11-22-interventions-case-queue-r4.md (v1.2)
 ---
 
 # Какая неопределённость может перевернуть выбор: пять вопросов к плану разгрузки очереди кейсов
