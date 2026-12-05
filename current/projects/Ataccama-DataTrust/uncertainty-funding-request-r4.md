@@ -1,9 +1,9 @@
 ---
 type: model
 date: 2026-12-03
-course: R4.4:1, R4.4:Tasks1
+course: R4.4:1, R4.4:Tasks1, R4.4:Tasks2, R4.4:Tasks3, R4.4:Tasks4
 problem_card: problem-cards-r4.md, B-1 (funding 2027)
-status: v1.0 (checked against FPF Library FIN.16:4, C.11.DUA:4, 6, C.28, A.2.8:4.4; snapshot 20261126T210836Z)
+status: v1.1 (checked against FPF Library FIN.16:4, C.11.DUA:4, 6, C.28:4.1, 4.8, 4.9, C.28.CM:4.1-4.6, A.2.8:4.4; snapshots 20261126T210836Z, 20261205T065712Z)
 ---
 
 # Clarifying an uncertain situation: the 2027 funding request
