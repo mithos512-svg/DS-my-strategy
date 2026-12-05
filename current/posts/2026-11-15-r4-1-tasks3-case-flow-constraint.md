@@ -6,7 +6,7 @@ url:
 created: 2026-11-15
 published_at:
 status: черновик
-source: R4.1:10, R4.1:Tasks3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/case-flow-constraint-r4.md (v1.0)
+source: R4.1:10, R4.1:Tasks3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-15-case-flow-constraint-r4.md (v1.0)
 ---
 
 # Ищем ограничение: оказалось, что это я
