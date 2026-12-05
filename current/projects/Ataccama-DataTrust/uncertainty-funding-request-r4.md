@@ -115,8 +115,118 @@ Plus the original two (own estimate as a single figure; postponing) - now as two
 
 **Cheapest and most decisive first steps:** the range-vs-limit check (own work, no vendor needed) and the split price request to the vendor.
 
+## 7. Alternative hypotheses and a distinguishing prediction (R4.4:Tasks2)
+
+**User's first version:**
+- Explanation 1: vendor functionality not ready → vendor delays the estimate → I cannot submit.
+- Explanation 2: we bundled several projects into one request → one project (P) has no estimate → I cannot submit the whole request.
+- Predictions were written as actions (meeting with a demo; ask the manager about the priority of the bundled request).
+
+**FPF check:** the two explanations are not rivals - they sit on different links and can both be true. Explanation 1 answers "why is there no estimate"; explanation 2 answers "why does a missing estimate for one project block everything". Bundling is a joint condition, like the rule "urgent preempts everything" in the case-queue graphs (C.28.CM:4.1, 4.3).
+
+```
+Vendor functionality not ready → vendor delays estimate → no estimate for project P ─┐
+Projects bundled into one request ────────────────────────────────────────────────────┴→ cannot submit
+```
+
+**Predictions rewritten as observations:**
+- *Explanation 1:* at the meeting the vendor shows existing modules working and can price them at once; roadmap functions appear only as slides, without a release date the vendor will put in writing. If all budgeted functions are shown working and there is still no estimate - explanation 1 is refuted.
+- *Explanation 2:* asked whether projects with estimates can be submitted now and P separately later, the manager and the budget process allow it, the projects with estimates fit the approved limit, and the block disappears without any vendor information.
+
+**Distinguishing prediction (same intervention in both models, C.28.CM:4.5):** split the request while the vendor's behaviour stays the same.
+- If bundling is the block → after splitting, the projects with estimates are submitted now; waiting concerns only P.
+- If the vendor is the block → splitting does not help (the limit is shared, so without P's amount it is unknown whether room remains for the others; or the process requires one request); nothing can be submitted until there is an estimate or at least a range for P.
+- Settled by one conversation with the manager plus one calculation: projects with estimates + the upper bound of the own estimate for P vs the limit.
+
+## 8. Alternative results of the check (R4.4:Tasks3)
+
+**Hypothesis:** functionality included in the budget is not ready → the vendor delays the estimate for project P → I cannot submit the request. Three links: L1 not ready; L2 the delay is because of that; L3 without P's estimate the request cannot be submitted.
+
+**Check:** meeting with a demo of every budgeted function + a split price request (existing vs new modules). **Conditions** without which results cannot be read: our parameters sent; the request in the form the vendor or procurement requires.
+
+Results mapped to C.28:4.9 verdicts:
+
+**Refuted (unsupported):**
+
+| Observation | Condition | Link refuted |
+|---|---|---|
+| All budgeted functions shown working, still no estimate | parameters sent, request correct | L2 |
+| Existing-module prices delayed as much as new ones | both requests sent at once in the same form | L2 |
+| After the meeting the vendor quickly sends prices for new functions too, with a written release date | the vendor's usual turnaround | L1, L2 |
+| The request can be submitted without P's estimate (range accepted, or split allowed) | manager's answer / budget process rules | L3 - the hypothesis may be right about the vendor and still wrong about the request |
+
+**Partly supported (bounded):**
+
+| Observation | Limitation |
+|---|---|
+| Core (catalog, DQ) works and is priced fast; only some functions (e.g., MCP, AI features) are not ready and unpriced | holds for **part of project P**; the rest can be submitted |
+| Functions work in the vendor's demo environment but are not released for our deployment or version | "not ready" means **not ready for our environment**; the date depends on a release, not on development |
+| The vendor gives an estimate "subject to the function's release" | readiness affects the estimate's **bindingness**, not its existence; that part goes in as a reserve |
+| Readiness is one cause, but prices for new modules are also not approved | the hypothesis explains **part of the delay**; two events to wait for |
+| The delay is due to readiness, but the upper bound of the estimate for P plus the other projects fits the limit | L1, L2 true, L3 not: the estimate is not needed for the **limit check**, only for the contract |
+
+**Uninformative (no change):** "we are working on it"; a roadmap presentation (intent, not commitment - A.2.8); a verbal "all ready by Q2" without a written date or contract term; other customers praising existing modules; speed and tone of correspondence; the manager's pressure on timing; any answer arriving after the budget deadline (C.11.DUA:4.2).
+
+## 9. Updating the degree of confidence (R4.4:Tasks4)
+
+**Method (R4.4:4):** posterior odds = prior odds × likelihood ratio; the likelihood ratio = P(observation | H) / P(observation | not H). Numbers below are **expert guesses** to be replaced by the user's own; the value is in the structure - which observation moves the estimate most and where the action changes (FIN.16:4.6).
+
+**Prior, spread over the rivals:**
+
+| Explanation | Prior |
+|---|---|
+| H: functionality not ready | 0.40 |
+| Prices for new modules not approved | 0.20 |
+| Negotiation tactic | 0.15 |
+| Vendor lacks our parameters | 0.15 |
+| Formal request via procurement needed | 0.10 |
+
+Prior odds of H = 2 : 3.
+
+**O1 - existing modules priced fast, new ones not:**
+
+| Explanation | P(O1 \| explanation) | Weight before | Weight after |
+|---|---|---|---|
+| H | 0.8 | 0.40 | 0.32 |
+| Prices not approved | 0.8 | 0.20 | 0.16 |
+| Tactic | 0.3 | 0.15 | 0.045 |
+| Lacks parameters | 0.1 | 0.15 | 0.015 |
+| Formal request | 0.1 | 0.10 | 0.01 |
+
+Odds after O1 ≈ 0.32 : 0.23 ≈ **1.4 : 1** (likelihood ratio ≈ 2). Removes "parameters" and "procurement"; hardly separates H from "prices not approved".
+
+**O2 - roadmap functions shown only on slides, no working demo** (taken second because it targets the remaining rival):
+
+| Explanation | P(O2 \| explanation) | Weight after O1 | Weight after O2 |
+|---|---|---|---|
+| H | 0.9 | 0.32 | 0.288 |
+| Prices not approved | 0.1 | 0.16 | 0.016 |
+| Tactic | 0.2 | 0.045 | 0.009 |
+| Lacks parameters | 0.1 | 0.015 | 0.0015 |
+| Formal request | 0.1 | 0.01 | 0.001 |
+
+Odds after O1 and O2 ≈ 0.288 : 0.0275 ≈ **10 : 1** (~90 %).
+
+- **O2′ - all functions shown working:** P(O2′ | H) ≈ 0.05 → odds fall about 15 times, to **1 : 10 or lower**; turn to the rivals.
+- **O3 - "we are working on it":** ≈ 0.9 under every explanation → likelihood ratio ≈ 1, no change (the uninformative observation from section 8, in numbers).
+
+**Lesson's three questions:** how likely is the delay if H is true - high; if H is false - also high (four other explanations), so the delay itself says little; how surprised if H is false - not very, so 2 : 3 is a fair prior, not the 4 : 1 it felt like.
+
+**Action thresholds (confidence matters only where it changes the action):**
+
+| Odds of H after the meeting | Action |
+|---|---|
+| ≥ 3 : 1 | Split the budget request by readiness: roadmap functions as a conditional part or reserve; contract term "payment after availability" |
+| between 1 : 3 and 3 : 1 | Decision not moved: one more distinguishing observation (written release date, a reference customer) |
+| ≤ 1 : 3 | Work on the rivals: send parameters, formal request via procurement |
+
+**FPF notes:** two reports of one observation are one piece of evidence - O1 and O2 are updated sequentially with the rivals' weights recomputed, not by multiplying fixed ratios (C.28:4.8). This reasoning is on the observational rung: O2 supports link L1 (not ready), O1 supports link L2 (the delay is because of it) - both are needed (C.28:4.1). An observation compatible with every explanation gives no support (C.28.CM:4.6).
+
+**Meeting checklist:** `vendor-meeting-checklist.md`.
+
 ## Changes
 
+- v1.1 (2026-12-05): sections 7-9 - R4.4:Tasks2 (explanations on different links; predictions as observations; distinguishing prediction by splitting the request), R4.4:Tasks3 (results by C.28:4.9 verdicts, with conditions and limitations), R4.4:Tasks4 (sequential odds update over five explanations, action thresholds); link to the vendor meeting checklist.
 - v1.0 (2026-12-03): sense of the problem, first impulses, research questions after the FPF check; additional facts (approved limit, roadmap suspicion) turned the decision into a threshold question, added the adverse branch, the vendor hypothesis with four rivals and a distinguishing step, and the readiness split.
 
 ---
