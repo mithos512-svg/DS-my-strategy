@@ -6,7 +6,7 @@ url:
 created: 2026-12-05
 published_at:
 status: черновик
-source: R4.4:Tasks2, R4.4:Tasks3, R4.4:Tasks4 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/uncertainty-funding-request-r4.md (v1.1)
+source: R4.4:Tasks2, R4.4:Tasks3, R4.4:Tasks4 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/2026-12-03-uncertainty-funding-request-r4.md (v1.1)
 ---
 
 # «Вендор тянет, потому что не готов»: как я проверял подозрение и насколько в нём уверен
