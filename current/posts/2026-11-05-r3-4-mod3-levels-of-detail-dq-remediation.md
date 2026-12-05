@@ -6,7 +6,7 @@ url:
 created: 2026-11-05
 published_at:
 status: черновик
-source: R3.4:7, R3.4:Mod3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/levels-of-detail-dq-issue-remediation.md (v0.2); FPF Library снапшот 20261105T084056Z
+source: R3.4:7, R3.4:Mod3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-05-levels-of-detail-dq-issue-remediation.md (v0.2); FPF Library снапшот 20261105T084056Z
 ---
 
 # Уровни детализации: одна таблица, в которой смешались четыре отношения
