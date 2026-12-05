@@ -6,7 +6,7 @@ url:
 created: 2026-11-26
 published_at:
 status: черновик
-source: R4.3:3, R4.3:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/cause-effect-pairs-case-queue-r4.md (v1.2)
+source: R4.3:3, R4.3:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-26-cause-effect-pairs-case-queue-r4.md (v1.2)
 ---
 
 # Срочное поручение - достаточная причина? Только по нашему правилу
