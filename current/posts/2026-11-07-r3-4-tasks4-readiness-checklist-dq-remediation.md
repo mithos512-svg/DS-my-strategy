@@ -6,7 +6,7 @@ url:
 created: 2026-11-07
 published_at:
 status: черновик
-source: R3.4:10, R3.4:Tasks4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/checklist-readiness-dq-issue-remediation.md (v1.0) + dq-issue-remediation-readiness-checklist.xlsx; FPF Library снапшоты 20261105T075950Z, 20261106T052652Z
+source: R3.4:10, R3.4:Tasks4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-07-checklist-readiness-dq-issue-remediation.md (v1.0) + dq-issue-remediation-readiness-checklist.xlsx; FPF Library снапшоты 20261105T075950Z, 20261106T052652Z
 ---
 
 # Чек-лист готовности: как из глоссария, разбиения и справочников собирается одна форма
