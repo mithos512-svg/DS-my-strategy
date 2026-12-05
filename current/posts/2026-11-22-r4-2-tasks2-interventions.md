@@ -6,7 +6,7 @@ url: https://systemsworld.club/t/tri-vmeshatelstva-i-nichego-ne-delat-kak-ya-pla
 created: 2026-11-22
 published_at: 2026-11-26
 status: опубликован
-source: R4.2:6, R4.2:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/interventions-case-queue-r4.md (v1.0)
+source: R4.2:6, R4.2:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-22-interventions-case-queue-r4.md (v1.0)
 ---
 
 # Три вмешательства и «ничего не делать»: как я планировал разгрузку очереди кейсов
