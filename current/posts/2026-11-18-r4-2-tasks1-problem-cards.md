@@ -6,7 +6,7 @@ url: https://systemsworld.club/t/kartochka-problemy-kak-ya-zapisal-reshenie-vmes
 created: 2026-11-18
 published_at: 2026-11-26
 status: опубликован
-source: R4.2:4, R4.2:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/problem-cards-r4.md (v1.0)
+source: R4.2:4, R4.2:Tasks1 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-18-problem-cards-r4.md (v1.0)
 ---
 
 # Карточка проблемы: как я записал решение вместо проблемы - и что с этим сделал
