@@ -6,7 +6,7 @@ url:
 created: 2026-11-05
 published_at:
 status: черновик
-source: R3.4:8, R3.4:Mod4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/classifiers-dq-issue-remediation.md (v0.1); FPF Library снапшот 20261105T084056Z
+source: R3.4:8, R3.4:Mod4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-05-classifiers-dq-issue-remediation.md (v0.1); FPF Library снапшот 20261105T084056Z
 ---
 
 # Классификаторы для чек-листа: что о каждом объекте нужно уметь сказать заранее
