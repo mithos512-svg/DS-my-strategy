@@ -6,7 +6,7 @@ url: https://systemsworld.club/t/operaczionnaya-mantra-dlya-potoka-kejsov-devyat
 created: 2026-11-15
 published_at: 2026-11-15
 status: опубликован
-source: R4.1:12, R4.1:Tasks4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/case-flow-mantra-r4.md (v1.0); FPF Library снапшот 20261114T101245Z
+source: R4.1:12, R4.1:Tasks4 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-15-case-flow-mantra-r4.md (v1.0); FPF Library снапшот 20261114T101245Z
 ---
 
 # Операционная мантра для потока кейсов: девять шагов, из которых пройдены пока только мысленно
