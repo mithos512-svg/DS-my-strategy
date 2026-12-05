@@ -4,7 +4,7 @@ published: false
 platform: МИМ клуб (systemsworld.club)
 created: 2026-11-05
 status: черновик
-source: R3.4:Mod1, R3.4:Mod2, R3.4:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/glossary-dq-issue-remediation.md (v0.2); FPF Library снапшот 20261105T075950Z
+source: R3.4:Mod1, R3.4:Mod2, R3.4:Tasks2 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-05-glossary-dq-issue-remediation.md (v0.2); FPF Library снапшот 20261105T075950Z
 ---
 
 # Глоссарий для чек-листа: как выглядит «хорошо» в контроле устранения проблем качества данных
