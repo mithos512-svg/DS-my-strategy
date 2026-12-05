@@ -6,7 +6,7 @@ url:
 created: 2026-11-06
 published_at:
 status: черновик
-source: R3.4:9, R3.4:Mod5 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/attributes-relations-dq-issue-remediation.md (v0.3); FPF Library снапшот 20261106T052652Z
+source: R3.4:9, R3.4:Mod5 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-06-attributes-relations-dq-issue-remediation.md (v0.3); FPF Library снапшот 20261106T052652Z
 ---
 
 # Атрибуты и отношения: «вызвала» и «устраняет» оказались слишком сильными словами
