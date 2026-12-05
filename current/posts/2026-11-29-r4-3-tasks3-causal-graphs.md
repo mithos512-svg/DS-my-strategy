@@ -6,7 +6,7 @@ url:
 created: 2026-11-29
 published_at:
 status: черновик
-source: R4.3:4, R4.3:5, R4.3:Tasks3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/causal-graphs-case-queue-r4.md (v1.0); картинки графов - g1.png, g2.png, g3.png
+source: R4.3:4, R4.3:5, R4.3:Tasks3 (MimEcoSys/docs, commit faed795, 04.11.2026); current/projects/Ataccama-DataTrust/2026-11-29-causal-graphs-case-queue-r4.md (v1.0); картинки графов - g1.png, g2.png, g3.png
 ---
 
 # Три графа причинности для очереди кейсов: где спрятались искажающие факторы и коллайдеры
