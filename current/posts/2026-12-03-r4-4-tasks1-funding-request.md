@@ -6,7 +6,7 @@ url:
 created: 2026-12-03
 published_at:
 status: черновик
-source: R4.4:1, R4.4:Tasks1 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/uncertainty-funding-request-r4.md (v1.0)
+source: R4.4:1, R4.4:Tasks1 (MimEcoSys/docs); current/projects/Ataccama-DataTrust/2026-12-03-uncertainty-funding-request-r4.md (v1.0)
 ---
 
 # Подать оценку или ждать вендора? Как ложный выбор из двух вариантов превратился в восемь
